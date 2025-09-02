@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ResultadosIMC">
+
+    <TextView
+        android:id="@+id/tv_imc"
+        android:layout_width="352dp"
+        android:layout_height="113dp"
+        android:layout_marginTop="16dp"
+        android:hint="IMC"
+        android:text="IMC"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_usuario"
+        android:layout_width="350dp"
+        android:layout_height="99dp"
+        android:layout_marginTop="12dp"
+        android:text="Usuario"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_estado" />
+
+    <ImageView
+        android:id="@+id/img_estado"
+        android:layout_width="264dp"
+        android:layout_height="229dp"
+        android:layout_marginTop="24dp"
+        android:contentDescription="Imagen IMC"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_imc" />
+
+    <TextView
+        android:id="@+id/tv_recomendacion"
+        android:layout_width="358dp"
+        android:layout_height="191dp"
+        android:layout_marginTop="8dp"
+        android:text="Recomendaciones"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.566"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_usuario" />
+</androidx.constraintlayout.widget.ConstraintLayout>
